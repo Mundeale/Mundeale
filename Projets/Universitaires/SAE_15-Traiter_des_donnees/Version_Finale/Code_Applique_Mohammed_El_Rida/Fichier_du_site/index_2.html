@@ -1,0 +1,123 @@
+<html><link href="https://fonts.googleapis.com/css2?family=Chau+Philomene+One&display=swap" rel="stylesheet">
+<head>
+<title>2/3 - Qualité de vie</title>
+<link rel='stylesheet' type='text/css' media='screen' href='index_2.css' />
+<link rel='icon' type='image/png' href='icon.png' />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Importation de la bibliothèque Chart.js pour le bon fonctionnement du graphique -->
+</head><body>
+<img src="fond.png" alt="Image de fond" class="background-image"><div class="container_sans_texte">
+              <h1>Graphe des villes en fonction de leurs conditions de vie <hr class='divider_projet'>Établie sur l'Indice de Qualité de Vie<hr class='divider_projet_2'></h1>
+                <ul class="Logo_lg">
+                   <a href="index.html"><img src="logo_cl.png" class ="Logo_lg" ></a>
+                </ul>
+                <ul class="Logo_g">
+                   <a href="index_3.html"><img src="logo_g.png" class ="Logo_g" ></a>
+                </ul>
+              </div>
+              <div class="container_primaire">
+            <!-- Premier conteneur avec graphique -->
+                 <div class="container">
+                     <div class="titre_tableau">
+                         <h2>Quel sous-indice (sécurité, santé, coût de la vie, etc.) exerce la plus grande influence sur l'indice global de qualité de vie ?</h2>
+                     </div>
+                    <div class="container_graphique">
+                        <div class="container_graphe_2">
+                             <div class="pie-chart_graphe_2"></div>
+                             <div class="legend_graphe_2" id="legend_graphe_2"></div>
+                        </div>                      
+                     </div>
+                 </div>
+            <!-- Second conteneur avec graphique -->
+                 <div class="container_2">
+                     <div class="titre_tableau">
+                         <h2>Quelle est la répartition des villes en fonction de leur indice de qualité de vie ?</h2>
+                     </div>
+                     <div class="container_graphique">
+                         <div class="container_graphe">
+                             <div class="pie-chart_graphe" id="pieChart_graphe"></div> <!-- Lance le script Graphique camembert qui a etait pris sur internet -->
+                             <div class="legend_graphe" id="legend_graphe"></div>      <!-- et combiner avec le code python pour afficher les données ------------>
+                         </div>                                             
+                     </div>
+                 </div>
+              </div>
+              
+            <script>
+                const data_2 = [
+                    {label: "Pouvoir d'Achat", value: 21.01, color: "#ff6384"},
+                    {label: "Securite", value: 16.89, color: "#36a2eb"},
+                    {label: "Soins", value: 15.52, color: "#cc65fe"},
+                    {label: "Cout de la vie", value: 3.01, color: "#ffb347"},
+                    {label: "Prix de l'immobilier/Revenu", value: 7.41, color: "#4caf50"},
+                    {label: "Transports", value: 10.83, color: "#ff9f40"},
+                    {label: "Pollution", value: 10.14, color: "#ffcd56"},
+                    {label: "Climat", value: 15.20, color: "#36a2eb"}
+                ];
+
+                function createPieChart(data_2) {
+                    const pieChart = document.querySelector('.pie-chart_graphe_2');
+                    const legend = document.getElementById('legend_graphe_2');
+                    let currentAngle = 0;
+                    const total = data_2.reduce((sum, item) => sum + item.value, 0);
+                    let gradientParts = data_2.map(item => {
+                        const percentage = (item.value / total) * 100;
+                        const startAngle = currentAngle;
+                        const endAngle = currentAngle + percentage;
+                        currentAngle = endAngle;
+                        return `${item.color} ${startAngle}% ${endAngle}%`;
+                    }).join(', ');
+                    pieChart.style.background = `conic-gradient(${gradientParts})`;
+
+                    legend.innerHTML = '';
+                    data_2.forEach(item => {
+                        const legendItem = document.createElement('div');
+                        legendItem.className = 'legend-item_graphe_2';
+                        legendItem.innerHTML = `
+                            <div class="color-box_graphe_2" style="background-color: ${item.color};"></div>
+                            <span>${item.label} : <span class="value_graphe_2">${item.value} %</span></span>
+                        `;
+                        legend.appendChild(legendItem);
+                    });
+                }
+
+                createPieChart(data_2);
+            </script>
+        <script>
+    // Exemple de valeurs (modifiable)
+    const data = [
+      { label: "Qualité de vie élevée", value: 48.88, color: "#ff6384" },{ label: "Qualité de vie moyenne", value: 38.20, color: "#36a2eb" },{ label: "Qualité de vie faible", value: 12.92, color: "#cc65fe" }, ]; 
+    function createPieChart(data) {
+      const pieChart = document.getElementById('pieChart_graphe');
+      const legend = document.getElementById('legend_graphe');
+
+      // Calcul du total
+      const total = data.reduce((sum, item) => sum + item.value, 0);
+
+      // Génération du dégradé
+      let currentAngle = 0;
+      const gradientParts = data.map(item => {
+        const percentage = (item.value / total) * 100;
+        const startAngle = currentAngle;
+        const endAngle = currentAngle + percentage;
+        currentAngle = endAngle;
+        return `${item.color} ${startAngle}% ${endAngle}%`;
+      }).join(', ');
+
+      // Appliquer le gradient au camembert
+      pieChart.style.background = `conic-gradient(${gradientParts})`;
+
+      // Générer la légende
+      legend.innerHTML = ''; // Réinitialiser la légende
+      data.forEach(item => {
+        const legendItem = document.createElement('div');
+        legendItem.className = 'legend-item_graphe';
+        legendItem.innerHTML = `
+          <div class="color-box_graphe" style="background-color: ${item.color};"></div>
+          <span>${item.label} : <span class="value_graphe">${item.value} %</span></span>
+        `;
+        legend.appendChild(legendItem);
+      });
+    }
+
+    // Créer le graphique avec les données fournies
+    createPieChart(data);
+  </script>

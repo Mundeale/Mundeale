@@ -1,0 +1,130 @@
+body { font-family: 'Chau Philomene One', sans-serif; overflow-x: hidden; } 
+     h2 {
+      color: white; 
+      margin-top: 3vh; /* Éloignement de 3vh du bord supérieur */
+      margin-left: 2vh; /* Éloignement de 2vh du bord gauche */
+      margin-bottom: 1vh; /* Éloignement de 1vh du bord inférieur */
+      font-size: 2.7vh; /* Taille de la police de caractères */
+    }
+    p {
+      color: white; /* Couleur du texte */
+      margin-top: 3vh; /* Éloignement de 3vh du bord supérieur */
+      margin-left: 2vh; /* Éloignement de 2vh du bord gauche */
+      margin-bottom: 1vh; /* Éloignement de 1vh du bord inférieur */
+      font-size: 2.4vh; /* Taille de la police de caractères */
+    }
+             .Logo_g {
+display: flex;
+align-items: center; /* Centre verticalement le logo */
+position: absolute;
+left: 0px;
+top: 7px;
+padding-left: 40px; /* Espace avec le bord droit */
+padding-bottom: 30px; /* Espace avec le bord droit */
+hight: 10vh; 
+width: 10vh;
+}
+.logo_g a {
+    display: inline-block; /* Assure que les liens enveloppent les images */
+}
+
+.logo_g img {
+    transition: transform 0.3s; /* Ajoute un effet de transition au survol */
+}
+
+.logo_g a:hover img {
+    transform: scale(1.1); /* Agrandit légèrement l'image au survol */
+    cursor: pointer; /* Change le curseur pour indiquer un lien */
+}
+
+.Logo_cl {
+display: flex;
+align-items: center; /* Centre verticalement le logo */
+position: absolute;
+right: 0px;
+top: 7px;
+padding-right: 40px; /* Espace avec le bord droit */
+padding-bottom: 30px; /* Espace avec le bord droit */
+hight: 10vh; 
+width: 10vh;
+}
+.logo_cl a {
+    display: inline-block; /* Assure que les liens enveloppent les images */
+}
+
+.logo_cl img {
+    transition: transform 0.3s; /* Ajoute un effet de transition au survol */
+}
+
+.logo_cl a:hover img {
+    transform: scale(1.1); /* Agrandit légèrement l'image au survol */
+    cursor: pointer; /* Change le curseur pour indiquer un lien */
+}
+.calcul {
+   width: 90%; 
+   height: 9vh;         
+   position: relative;
+   left: -1.6vh      
+}
+.calcul a {
+    display: inline-block; /* Assure que les liens enveloppent les images */
+}
+
+.calcul img {
+    transition: transform 0.3s; /* Ajoute un effet de transition au survol */
+}
+
+.calcul a:hover img {
+    transform: scale(1.02); /* Agrandit légèrement l'image au survol */
+    cursor: pointer; /* Change le curseur pour indiquer un lien */
+}
+             .container_sans_texte {
+    font-size: 2.40vh;
+    text-align: center;
+    border-top: 2.45vh solid #00000000;
+    border-bottom: 4.7vh solid #00000000;
+    background: rgba(0, 0, 0, 0.151);
+    color: orange;
+    height: 11%; /* Ajustez cette valeur selon vos besoins */
+    width: 100%; /* Assurez-vous que la largeur est de 100% */
+    margin-bottom: 2%; /* Ajoutez un léger espace en bas */
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: orange;
+             
+}.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}.divider_projet {
+    width: 126.7vh;
+    margin: 5px auto;
+    border: 0.3vh solid white;
+             
+}.divider_projet_2 {
+    width: 71.5vh;
+    margin: 0 auto;
+    border: 0.3vh solid white;
+             
+}
+             .container_primaire {
+            margin-left: auto; /* Centre à gauche */
+            margin-right: auto; /* Centre à droite */
+            margin-bottom: 1%;
+            padding: 10px;
+            display: block;
+            justify-content: space-between;  /* Espace entre les conteneurs */
+            position: relative;
+            width: 99%; /* Prend toute la largeur disponible */;
+            height: 72vh;  /* La hauteur s'ajuste au contenu */
+            max-height: 72vh;
+            background: rgb(0 0 0 / 16%);
+            border-radius: 0%
+        }

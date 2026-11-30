@@ -1,0 +1,219 @@
+body { font-family: 'Chau Philomene One', sans-serif; overflow-x: hidden; } 
+    .container_graphe {
+      width: 55vh   ;
+      height: 55vh ;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      <!--border: 2px solid #000000;-->
+      <!--border-radius: 10px;-->
+      background: #ffffff00;
+      padding: 10px;
+    }
+
+    .pie-chart_graphe {
+      width: 90%;
+      height: 90%;
+      border-radius: 50%;
+      background: conic-gradient(gray 0% 100%); /* Par défaut */
+      margin-bottom: 3vh;
+
+    }
+
+    .legend_graphe {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      font-size: 2vh;    }
+
+    .legend-item_graphe {
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+      margin: 5px;
+      margin-bottom: 10px;
+    }
+
+    .color-box_graphe {
+      width: 12px;
+      height: 12px;
+      margin-right: 5px;
+      border: 1px solid #000;
+    }
+
+    .value_graphe {
+      font-weight: bold;
+    }.container_graphe_2 {
+                    width: 55vh;
+                    height:  55vh;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    align-items: center;
+                    background: #ffffff00;
+                    padding: 10px;
+                }
+                .pie-chart_graphe_2 {
+                    width: 85%;
+                    max-width: 85%;
+                    height: 80%;
+                    max-height: 80%;
+                    border-radius: 50%;
+                    background: conic-gradient(#ff6384 0% 30%, #36a2eb 30% 60%, #cc65fe 60% 90%, #ffb347 90% 100%);
+                    margin-bottom: 3vh;
+                }
+                .legend_graphe_2 {
+                    width: 100%;
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    font-size: 1.7vh;
+                }
+                .legend-item_graphe_2 {
+                    display: flex;
+                    align-items: center;
+                    margin: 5px;
+                }
+                .color-box_graphe_2 {
+                    width: 12px;
+                    height: 12px;
+                    margin-right: 5px;
+                    border: 1px solid #000;
+                }
+                .value_graphe_2 {
+                    font-weight: bold;
+                }
+            .container_sans_texte {
+    font-size: 2.45vh;
+    text-align: center;
+    border-top: 2.45vh solid #00000000;
+    border-bottom: 4.7vh solid #00000000;
+    background: rgba(0, 0, 0, 0.151);
+    color: orange;
+    height: 11%; /* Ajustez cette valeur selon vos besoins */
+    width: 100%; /* Assurez-vous que la largeur est de 100% */
+    margin-bottom: 2%; /* Ajoutez un léger espace en bas */
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: orange;
+             
+}.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}.divider_projet {
+    width: 105vh;
+    margin: 5px auto;
+    border: 0.3vh solid white;
+             
+}.divider_projet_2 {
+    width: 69vh;
+    margin: 0 auto;
+    border: 0.3vh solid white;
+             
+}.container_primaire {
+            margin-left: auto; /* Centre à gauche */
+            margin-right: auto; /* Centre à droite */
+            margin-bottom: 1%;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;  /* Espace entre les conteneurs */
+            position: relative;
+            width: 98%; /* Prend toute la largeur disponible */;
+            height: 72vh;  /* La hauteur s'ajuste au contenu */
+            max-height: 72vh;
+        }.container, .container_2 {
+             /* Boite du contenaire */
+             color: white;
+            margin-top: auto;
+            margin-left: auto; 
+            margin-right: auto; 
+            margin-bottom: auto; 
+            padding: 1vh;
+            align-items: center;
+            justify-content: center;
+            flex: 0 0 48%; /* Prend 48% de l'espace disponible car 70 le fait depassé de l'ecran */
+            box-shadow: 0 0 1vh rgb(236 236 236);
+            /*positionement petit contener */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;  /* Espace entre les conteneurs */
+            position: relative;
+            width: 98%; /* Prend toute la largeur disponible */;
+            height: 72vh;  
+            font-size: 1.9vh;
+            } 
+             .titre_tableau {
+             padding: 1vh; /* Ajoute un espace de 20px à l'intérieur de l'élément */
+             <!--border: 1px solid black; /* Bordure pour visualiser le conteneur */-->
+              }
+             .contener_graphique {
+             align-items: center;
+             justify-content: center;
+             /* */
+             display: flex;
+             justify-content: space-between;  /* Espace entre les conteneurs */
+             position: relative;
+             height: 72vh; /* Prend toute la largeur disponible */;
+             width: 98%; /* Prend toute la largeur disponible */;
+             max-height: 40vh%;
+             flex: 0 0 48%; /* Prend 48% de l'espace disponible car 70 le fait depassé de l'ecran */
+             padding: 3px; /* Ajoute un espace de 20px à l'intérieur de l'élément */
+             border: 10px solid black; /* Bordure pour visualiser le conteneur */
+             }
+             h2 { text-align:center; }.Logo_lg {
+display: flex;
+align-items: center; /* Centre verticalement le logo */
+position: absolute;
+right: 0px;
+top: 7px;
+padding-right: 30px; /* Espace avec le bord droit */
+padding-bottom: 30px; /* Espace avec le bord droit */
+hight: 10vh; 
+width: 10vh;
+}
+.logo_lg a {
+    display: inline-block; /* Assure que les liens enveloppent les images */
+}
+
+.logo_lg img {
+    transition: transform 0.3s; /* Ajoute un effet de transition au survol */
+}
+
+.logo_lg a:hover img {
+    transform: scale(1.1); /* Agrandit légèrement l'image au survol */
+    cursor: pointer; /* Change le curseur pour indiquer un lien */
+}
+             .Logo_g {
+display: flex;
+align-items: center; /* Centre verticalement le logo */
+position: absolute;
+left: 0px;
+top: 7px;
+padding-left: 30px; /* Espace avec le bord droit */
+padding-bottom: 30px; /* Espace avec le bord droit */
+hight: 11vh; 
+width: 11vh;
+}
+.logo_g a {
+    display: inline-block; /* Assure que les liens enveloppent les images */
+}
+
+.logo_g img {
+    transition: transform 0.3s; /* Ajoute un effet de transition au survol */
+}
+
+.logo_g a:hover img {
+    transform: scale(1.1); /* Agrandit légèrement l'image au survol */
+    cursor: pointer; /* Change le curseur pour indiquer un lien */
+}
+             

@@ -1,0 +1,29 @@
+Binôme : Mohammed El Asri  / Rida El Ghalbzouri
+
+Bonjour,
+
+Dans le cadre de la SAE15 - Traiter des données, nous avons développé un site permettant de traiter et visualiser des données comme demandé. 
+Deux fichiers principaux vous permettent d'accéder à ce site :
+
+index.html : Ce nom a été donné car "index" et le nom des fichiers d'entrée par défaut des sites (c'est une convention utilisée par les serveurs web). Il est présent dans le sous-dossier Fichier_du_site.
+Site_Final_Mohammed_El_Rida.html : Ce fichier d'entrée a été conçu pour guider les utilisateurs, si on ne sait pas où cliquer, ce fichier redirige automatiquement vers la page principale du site ( index.html )
+
+Le site se compose de trois pages principales. La première présente des données ainsi qu'une problématique, tandis que la seconde aborde deux problématiques. Toutes ces problématiques sont basées sur les données fournies sur la première page. Les informations relatives à l'obtention de ces données sont détaillées sur la troisième page.
+
+Tableau des données :
+
+Une présentation des données sous forme de tableau permet d'avoir une vue claire des informations à analyser qui proviennent du fichier numeo.csv
+
+Graphiques dynamiques :
+Une page dédiée à la visualisation graphique des données pour faciliter l'analyse de celles-ci.
+
+Pour naviguer entre ces trois pages, il suffit de cliquer sur les boutons situés en haut à gauche et à droite de l'interface, chacun étant associé à une page. Cette fonctionnalité permet un basculement rapide entre les différentes représentations des données, ainsi que vers l'explication de l'obtention de ces mêmes données.
+
+Remarque supplémentaire :
+
+On vous recommande d'activer le" wrapping" pour le fichier python en utilisant la touche raccourci Alt + Z sous Windows. ca permet de mieux visualiser le code sur Visual Studio Code.
+Pour vous aider à vous repérer sur le site, le nom de l'onglet indique la page sur laquelle vous vous trouvez : 1/3, 2/3, 3/3.
+              
+
+Nous espérons que ce projet sera à la hauteur de vos attentes.
+

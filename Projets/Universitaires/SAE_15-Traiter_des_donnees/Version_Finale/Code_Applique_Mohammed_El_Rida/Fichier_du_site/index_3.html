@@ -1,0 +1,42 @@
+<html><link href="https://fonts.googleapis.com/css2?family=Chau+Philomene+One&display=swap" rel="stylesheet">
+<head>
+<title>3/3 - Qualité de vie</title>
+<link rel='stylesheet' type='text/css' media='screen' href='index_3.css' />
+<link rel='icon' type='image/png' href='icon.png' />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Importation de la bibliothèque Chart.js pour le bon fonctionnement du graphique -->
+</head><body>
+<img src="fond.png" alt="Image de fond" class="background-image"><div class="container_sans_texte">
+              <h1>Analyse des résultats obtenus pour les deux derniers graphiques<hr class='divider_projet'> ainsi que pour l'indice de qualité de vie<hr class='divider_projet_2'></h1>
+              <ul class="Logo_cl">
+                 <a href="index.html"><img src="logo_cl.png" class ="Logo_cl" ></a>
+              </ul>  
+              <ul class="Logo_g">
+                   <a href="index_2.html"><img src="logo_lg.png" class ="Logo_g" ></a>
+              </ul>
+              </div>
+              <div class="container_primaire">
+                   <h2><u>Information sur les deux premier tableau :</u></h2>
+                   <p>Le <a style="color: cyan" href="index.html">premier tableau</a> nous permet d'apercevoir les differents indices des villes : sécurité, santé, trafic, et plus, ils 
+                   sont obtenue à partir du fichier numeo.csv telecharge depuis le site 
+                   <a style="color: cyan;" href="https://fr.numbeo.com/qualit%C3%A9-de-vie/classements?title=2024-mid">https://fr.numbeo.com/</a> pour 
+                   se qu'il sagit de l'indice de qualité de vie presenté dans le <a style="color: cyan" href="index.html">deuxieme tableau</a>, il est calculé par le site numbeo à partir des indices de qualité de vie des villes.</p>
+                   <h2><u>Calcul de l'indice de qualité de vie :</u> (index.main = Indice de qualité de vie)</h2>
+                   <ul class="calcul">
+                   <a href="https://fr.numbeo.com/qualit%C3%A9-de-vie/indices-expliqu%C3%A9s"><img src="calcul.png" class ="calcul" ></a>
+                   </ul>
+                   <h2><u>Explication des résultats obtenus pour les deux derniers graphiques :</u></h2>
+                   <p>Pour le premier graphique "<a style="color: cyan" href="index_2.html">Quel sous-indice (sécurité, santé, coût de la vie, etc.) exerce la plus grande influence sur l'indice global de qualité de vie ?</a>"
+                   ,on détermine l'indice ayant le plus grand impact en calculant la moyenne de chaque colonne du fichier numeo.csv, puis en divisant ces moyennes par leur coefficient 
+                   (visible dans le calcul de l'indice de qualité de vie). Ensuite, on convertit les valeurs obtenues en pourcentage en divisant la moyenne de chaque colonne par la moyenne de la colonne de l'indice de qualité de vie.
+                   </p>
+                   <p>
+Pour le second "<a style="color: cyan" href="index_2.html">Quelle est la répartition des villes selon leur indice de qualité de vie ?</a>", les valeurs sont calculées ainsi : le programme 
+extrait les indices de qualité de vie depuis la colonne correspondante du fichier numeo.csv. Les indices sont regroupés en trois catégories :
+   * <u style="color: orange;" >Qualité de vie élevée : indices supérieurs à 150</u> /
+   * <u style="color: orange;">Qualité de vie moyenne : indices entre 100 et 150</u> /
+   * <u style="color: orange;">Qualité de vie faible : indices inférieurs à 100</u> / 
+Chaque catégorie est ensuite convertie en pourcentage en divisant sa somme par la somme totale des trois catégories, puis en multipliant le résultat par 100.
+                   </p>
+              
+              </div>
+              

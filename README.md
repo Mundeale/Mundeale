@@ -97,14 +97,14 @@ Je souhaite alors rejoindre une équipe où je pourrai continuer à progresser e
   <tr>
     <td align="center" width="350">
       <a href="https://github.com/Mundeale/Mundeale/tree/main/Projets/Universitaires">
-        <img src="./assets/projets_universitaires.png" alt="Projets universitaires" width="300">
+        <img src="./assets/projets_universitaires.svg" alt="Projets universitaires" width="300">
       </a>
       <br />
       <b>Projets universitaires</b>
     </td>
     <td align="center" width="350">
       <a href="https://github.com/Mundeale/Mundeale/tree/main/Projets/Personnels">
-        <img src="./assets/projets_personnels.png" alt="Projets personnels" width="300">
+        <img src="./assets/projets_personnels.svg" alt="Projets personnels" width="300">
       </a>
       <br />
       <b>Projets personnels</b>

@@ -1,4 +1,4 @@
-![Header.png](https://media.licdn.com/dms/image/v2/D4E16AQE_pC4gknsw4g/profile-displaybackgroundimage-shrink_350_1400/B4EaIX01sLHAAU-/0/1795696057443?e=1797465600&v=beta&t=Pjhb9XM7jDMQjDYQjBIoHcunHYu7s-2d3iy9yf6APXM)
+<img src="./assets/header.jpeg" alt="header.jpeg">
 <p>
   <h1 align="center"><b>Bienvenue sur ma page GitHub</b></h1>
 </p>

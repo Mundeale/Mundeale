@@ -6,11 +6,11 @@
 
 ### Étudiant en BUT R&T, parcours Cybersécurité, à l’IUT de Villetaneuse (Université Sorbonne Paris Nord).
 
-Je suis étudiant en 2e année de BUT Réseaux et Télécommunications, parcours Cybersécurité, à l’IUT de Villetaneus, je recherche une alternance de trois ans à partir de septembre 2027, dans le cadre de mon projet de cycle ingénieur en informatique. 
+Je suis étudiant en 2e année de BUT Réseaux et Télécommunications, parcours Cybersécurité, à l’IUT de Villetaneuse, je recherche une alternance de trois ans à partir de septembre 2027, dans le cadre de mon projet de cycle ingénieur en informatique. 
 
 Je recherche également un stage de 8 semaines à partir du 5 avril 2027.
 
-Je souhaite alors rejoindre une équipe où je pourrai continuer à progresser en développement et en systèmes informatiques, tout en contribuant à vos projets.
+Afin de rejoindre une équipe où je pourrai continuer à progresser en développement et en systèmes informatiques, tout en contribuant à vos projets.
 
 ---
 

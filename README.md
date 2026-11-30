@@ -71,7 +71,6 @@ Afin de rejoindre une équipe où je pourrai continuer à progresser en dévelop
   <source media="(prefers-color-scheme: light)" srcset="./assets/Skills_Animation_White.gif">
   <img align="left" alt="Animation de mes outils informatiques" src="./assets/Skills_Animation_White.gif">
 </picture>
-<br />
 <br>
 <h3 align="left">Mon parcours</h3>
 <ul align="left">

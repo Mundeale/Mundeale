@@ -65,7 +65,7 @@ Afin de rejoindre une équipe où je pourrai continuer à progresser en dévelop
 <br>
 
 <h2 align="center">À propos de moi</h2>
-<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/Skills_Animation_Dark.gif">
   <source media="(prefers-color-scheme: light)" srcset="./assets/Skills_Animation_White.gif">
